@@ -1,0 +1,14 @@
+[
+  {
+    "topic": "Projectile Motion",
+    "laws": "Newton's Equations of Motion",
+    "equations": ["y = v0*sin(θ)*t - 0.5*g*t^2", "x = v0*cos(θ)*t"],
+    "constants": {"g": 9.81}
+  },
+  {
+    "topic": "Harmonic Oscillator",
+    "laws": "Hooke's Law",
+    "equations": ["F = -kx", "T = 2π√(m/k)"],
+    "constants": {}
+  }
+]
